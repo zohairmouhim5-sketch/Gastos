@@ -1,7 +1,7 @@
 // Cada instalación mantiene su propia caché, incluso en GitHub Pages.
 const base = self.registration.scope;
 const prefijo = 'gastos:' + base + ':';
-const cacheActual = prefijo + '1';
+const cacheActual = prefijo + '2';
 const rutas = ['index.html', 'manifest.json', 'icono-192.png', 'icono-512.png'];
 const archivos = rutas.map(ruta => new URL(ruta, base).href);
 
